@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SOMETHING IS FOR YOU MUMMAA ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+    <div class="main-bg"></div>
+    <audio id="bg-song" src="song.mp3" loop></audio>
+
+    <section id="home-screen" class="full-screen">
+        <div class="home-content">
+            <div class="profile-wrapper">
+                <div class="pulse-ring"></div>
+                <div class="profile-circle">
+                    <img src="a.jpeg" alt="Mom">
+                </div>
+            </div>
+            <h1 class="home-title">SOMETHING IS FOR YOU MUMMAA!!! ❤️</h1>
+            <p class="tap-hint">Tap to unlock your surprise</p>
+        </div>
+    </section>
+
+    <section id="menu-screen" class="full-screen hidden">
+        <div class="block-container">
+            <div class="menu-block letter-trigger">
+                <div class="block-icon">✉️</div>
+                <h3>READ MY HEART</h3>
+            </div>
+            <div class="menu-block memories-trigger">
+                <div class="block-icon">📸</div>
+                <h3>OUR MEMORIES</h3>
+            </div>
+        </div>
+    </section>
+
+    <div id="letter-popup" class="popup hidden">
+        <div class="popup-overlay"></div>
+        
+        <div class="letter-wrapper">
+            <div id="heart-overlay"></div>
+
+            <img src="rose.png" class="big-side-rose" alt="Rose">
+            
+            <div class="letter-card">
+                <button class="close-btn">×</button>
+                <div class="letter-scroll-area">
+                    <h2 class="letter-title">Meri Pyaari Mumma ❤️</h2>
+                    <p class="hindi-text">
+                        मेरी प्यारी माते, माताश्री, महतारी, मम्मी और मेरी पूरी दुनिया ❤️<br><br>
+                        आपको पता है ना… आप दुनिया की उन मम्मियों में से हो जो “मम्मी” 10 बार बोलने पर भी नहीं सुनतीं, लेकिन जैसे ही मैं “माताआ” या “महतारी” बोलती हूँ, तुरंत जवाब आ जाता है 😭😂 सच में, हमारी ये छोटी-छोटी बातें ही मेरी सबसे पसंदीदा यादें हैं।<br><br>
+                        आप बहुत स्ट्रॉन्ग हो मम्मी। इतनी स्ट्रॉन्ग कि कभी-कभी लगता है भगवान ने “माँ” बनाते समय सारी ताकत आपको ही दे दी 😭 आप हर चीज़ संभाल लेती हो — घर, टेंशन, मेरी बातें, मेरा मूड, मेरी गलतियाँ… सब कुछ। और आपके हाथ का खाना… उसके आगे तो दुनिया का कोई शेफ टिक ही नहीं सकता 🤌❤️<br><br>
+                        हाँ, बचपन में आपने मुझे बहुत मारा भी है 😂 और अभी भी जब आप आँख दिखाती हो ना… मेरी तो आज भी हालत खराब हो जाती है 😭 लेकिन सच बताऊँ? आपकी डाँट में भी प्यार ही था, है और हमेशा रहेगा।<br><br>
+                        मम्मी, मेरे लिए आपसे जुड़ी हर चीज़ special है। कोई एक memory बताना impossible है क्योंकि मेरी पूरी जिंदगी की सबसे खूबसूरत memories आप ही तो हो।<br><br>
+                        और एक बात… I love you मुम्म्म्म्म्म्मा ❤️ और sorry भी… अगर कभी मैंने कुछ गलत बोला हो, आपका दिल दुखाया हो। बचपन में या अब भी कभी-कभी मैं बिना सोचे बोल देती हूँ, फिर बाद में खुद ही regret होता है। मुझे पता है आपने मुझे उसी समय माफ भी कर दिया होगा… क्योंकि माँएँ ऐसी ही होती हैं 🥺 लेकिन फिर भी… दिल से sorry मम्मी।<br><br>
+                        आप सिर्फ मेरी माँ नहीं हो… आप मेरा घर हो, मेरी comfort place हो, मेरी सबसे safe feeling हो।<br><br>
+                        <b>Happy Mother’s Day मेरी महतारी 🌸❤️</b>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="memories-popup" class="popup hidden">
+        <div class="popup-overlay dark"></div>
+        <button class="close-btn white">×</button>
+        <div class="memory-gallery">
+            <div class="mem-card"><img src="a.jpeg"><p>THE QUEEN OF MY HEART 👑</p></div>
+            <div class="mem-card"><img src="b.jpeg"><p>YOUR SMILE IS MY FAVORITE VIEW ✨</p></div>
+            <div class="mem-card"><img src="c.jpeg"><p>STRONGEST WOMAN I KNOW! 💪</p></div>
+            <div class="mem-card"><img src="d.jpeg"><p>THANK YOU FOR YOUR ENDLESS LOVE ❤️</p></div>
+            <div class="mem-card"><img src="e.jpeg"><p>THE SECRET INGREDIENT IS LOVE 🥘</p></div>
+            <div class="mem-card"><img src="f.jpeg"><p>EVERY MEMORY IS A TREASURE 💎</p></div>
+            <div class="mem-card"><img src="g.jpeg"><p>MY SAFE PLACE, MY HOME 🏠</p></div>
+            <div class="mem-card"><img src="h.jpeg"><p>ALWAYS AND FOREVER! 🌸</p></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
